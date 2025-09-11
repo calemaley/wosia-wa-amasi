@@ -66,7 +66,7 @@ const Volunteer = () => {
       skills: ["Teaching", "Patience", "Creativity", "Communication"],
       impact: "Directly support 20-30 students daily",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/3059652/pexels-photo-3059652.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: false,
       icon: GraduationCap,
     },
@@ -98,7 +98,7 @@ const Volunteer = () => {
       ],
       impact: "Serve 100+ patients monthly",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/4263200/pexels-photo-4263200.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: true,
       icon: Stethoscope,
     },
@@ -129,7 +129,7 @@ const Volunteer = () => {
       ],
       impact: "Support 100+ community members",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: false,
       icon: Users,
     },
@@ -156,7 +156,7 @@ const Volunteer = () => {
       skills: ["Mentoring", "Communication", "Empathy", "Organization"],
       impact: "Mentor 15-20 young people",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/935949/pexels-photo-935949.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: false,
       icon: Heart,
     },
@@ -188,7 +188,7 @@ const Volunteer = () => {
       ],
       impact: "Support 10-15 individuals with special needs",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/7652031/pexels-photo-7652031.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: true,
       icon: Heart,
     },
@@ -215,7 +215,7 @@ const Volunteer = () => {
       skills: ["Technology", "Teaching", "Problem-solving", "Patience"],
       impact: "Train 50+ people in digital skills monthly",
       image:
-        "https://i.ibb.co/vxjcpZjD/Screenshot-from-2025-08-12-23-27-35.png",
+        "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=800",
       urgent: false,
       icon: BookOpen,
     },
@@ -308,9 +308,18 @@ const Volunteer = () => {
   return (
     <>
       {/* Hero Section */}
-      <section className="pt-0 bg-gradient-to-br from-charity-orange-500 to-charity-green-600 relative">
+      <section className="pt-0 bg-gradient-to-br from-charity-orange-500 to-charity-green-600 relative overflow-hidden">
+        <video
+          className="absolute inset-0 w-full h-full object-cover"
+          src="https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2Fe8c47f925a6f4688bcf58cde4a4de079?alt=media&token=3932eb45-6e62-45eb-ad95-41c0d85f8a5c&apiKey=12495c24e4264caea932f0480ae45edc"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+        <div className="absolute inset-0 bg-black/30" />
         <Navigation />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <AnimatedSection animation="slideUp">
             <div className="text-center text-white">
               <Users className="h-16 w-16 mx-auto mb-6" />

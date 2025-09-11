@@ -28,8 +28,8 @@ const About = () => {
       bio: "Humanity is the heartbeat of life, it is kindness, compassion, and love shared without expecting anything in return.",
       fullBio:
         "Humanity is the heartbeat of life, it is kindness, compassion, and love shared without expecting anything in return. At Tabasamu Charity, we believe every smile we give, every hand we extend, and every act of care we show makes the world a better place. True humanity is found in seeing ourselves in others, uplifting those in need, and choosing love over indifference. In small acts of goodness, we build hope, and in unity, we create change.",
-      email: "judith@tabasamu.org",
-      phone: "+254-700-123-456",
+      email: "silajudith2019@gmail.com",
+      phone: "+254 714 367286",
       achievements: [
         "Coordinated over 100 community outreach programs",
         "Established partnerships with 40+ local organizations",
@@ -44,8 +44,8 @@ const About = () => {
       bio: "Humanity is a reflection of God's love, a bond that unites us in compassion, dignity, and purpose.",
       fullBio:
         "Humanity is a reflection of God's love, a bond that unites us in compassion, dignity, and purpose. It is seen in the kindness we show, the justice we uphold, and the hope we nurture for one another. The Bible reminds us of this truth in Micah 6:8: 'He has shown you, O man, what is good. And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God.' In living this way, we embrace the essence of our shared humanity and reflect the heart of God to the world.",
-      email: "philip@tabasamu.org",
-      phone: "+254-700-123-457",
+      email: "omondimuga175@gmail.com",
+      phone: "+254 794 107724",
       achievements: [
         "Developed comprehensive education support programs",
         "Led faith-based community development initiatives",
@@ -100,34 +100,30 @@ const About = () => {
 
   const milestones = [
     {
-      year: "2015",
-      event: "Tabasamu Charity was founded with a mission to transform lives",
-      achievement: "First 50 children sponsored",
-    },
-    {
-      year: "2017",
-      event: "Launched our education support program",
-      achievement: "Built first school library",
-    },
-    {
-      year: "2019",
-      event: "Expanded healthcare services",
-      achievement: "Mobile clinic program started",
-    },
-    {
       year: "2021",
-      event: "COVID-19 emergency response",
-      achievement: "Provided aid to 500+ families",
+      event: "First Charity",
+      achievement:
+        "Tabasamu Charity was founded with a mission to transform lives",
+    },
+    {
+      year: "2022",
+      event: "- Football tournaments ",
+      achievement: "Mens mental health awareness",
     },
     {
       year: "2023",
-      event: "Reached milestone of 1000 children helped",
-      achievement: "Opened community center",
+      event: "Free Medical Camp",
+      achievement: "Mobile clinic program started",
     },
     {
       year: "2024",
-      event: "Digital learning initiative launched",
-      achievement: "Technology labs in 5 schools",
+      event: "Charity Work",
+      achievement: "visited Rwai childrens home ",
+    },
+    {
+      year: "2025",
+      event: "Free Medical Camp",
+      achievement: "More smiles were created ",
     },
   ];
 
@@ -135,8 +131,17 @@ const About = () => {
     <>
       {/* Hero Section */}
       <section className="pt-0 relative overflow-hidden bg-gradient-to-br from-charity-orange-50 to-charity-green-50">
+        <video
+          className="absolute inset-0 w-full h-full object-cover"
+          src="https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2F1f6c0f523ad54f18a5f52f37dc049f0c?alt=media&token=9e514447-4494-4cd5-9725-09fe72e6d126&apiKey=12495c24e4264caea932f0480ae45edc"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+        <div className="absolute inset-0 bg-black/30" />
         <Navigation />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <AnimatedSection animation="slideUp">
             <div className="text-center mb-16">
               <h1 className="text-5xl md:text-6xl font-bold text-charity-neutral-800 mb-6">
@@ -424,7 +429,7 @@ const About = () => {
                     <img
                       src={member.image}
                       alt={member.name}
-                      className="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-700"
+                      className={`w-full h-80 object-cover ${member.name === "Philip Muga" ? "object-center" : "object-top"} group-hover:scale-110 transition-transform duration-700`}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <div className="absolute bottom-4 left-4 text-white">
@@ -508,7 +513,7 @@ const About = () => {
                     <img
                       src={selectedMember.image}
                       alt={selectedMember.name}
-                      className="w-full h-64 md:h-48 object-cover rounded-xl shadow-lg"
+                      className={`w-full h-64 md:h-48 object-cover ${selectedMember.name === "Philip Muga" ? "object-center" : "object-top"} rounded-xl shadow-lg`}
                     />
                   </div>
 

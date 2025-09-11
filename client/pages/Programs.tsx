@@ -104,16 +104,21 @@ const Programs = () => {
     {
       id: "kisumu-2024",
       title: "KISUMU Edition",
-      subtitle: "Seeds of change planted",
-      date: "10TH AUG 2024",
+      subtitle: "Free Medical Camp — Ndia Constituency (Kirinyaga County)",
+      date: "14TH JUL 2023",
       venue: "VICTORIA CHILDREN'S HOME - KISUMU",
       image:
-        "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-      theme: "Planting seeds of transformation",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2F72939ea3440543368bc0ebbfc320b894?format=webp&width=800",
+      theme: "Community health and wellness",
       description:
-        "Our successful Kisumu edition brought together 300+ volunteers and provided essential supplies to 150 children. The impact continues to grow.",
+        "A free medical camp serving Ndia Constituency in Kirinyaga County. Hundreds received checkups, medication, and referrals.",
       contact: "+254112459486",
       impact: "150 children supported, 50 families assisted",
+      gallery: [
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2F72939ea3440543368bc0ebbfc320b894?format=webp&width=800",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2Fc30a66eb6e534bc2957dc40b4a930493?format=webp&width=800",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2Fcf5e5110d5d1468ea1497a5989a33d23?format=webp&width=800",
+      ],
       fullDescription:
         "The Kisumu Edition marked a turning point in our community outreach efforts. Located near Lake Victoria, this event brought together hearts and hands from across the region to support children whose potential knows no bounds.\n\nThis successful event created lasting partnerships with local organizations and established sustainable programs that continue to benefit the community today.",
       actualImpact: [
@@ -143,14 +148,14 @@ const Programs = () => {
     {
       id: "eldoret-2024",
       title: "ELDORET Edition",
-      subtitle: "Champions of tomorrow",
+      subtitle: "Football Tournaments",
       date: "25TH MAY 2024",
       venue: "HIGHLANDS ORPHANAGE - ELDORET",
       image:
         "https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
       theme: "Raising champions",
       description:
-        "The Eldoret edition focused on sports and recreational activities alongside our traditional support programs, creating lasting memories for the children.",
+        "A community football tournament bringing together schools and youth teams, promoting sportsmanship and talent development.",
       contact: "+254112459487",
       impact: "200 children reached, sports equipment provided",
       fullDescription:
@@ -230,10 +235,6 @@ const Programs = () => {
         </p>
 
         <div className="space-y-2 mb-4">
-          <div className="flex items-center text-charity-neutral-600">
-            <MapPin className="h-4 w-4 mr-2 text-charity-orange-500" />
-            <span className="text-sm">{event.venue}</span>
-          </div>
           <div className="flex items-center text-charity-neutral-600">
             <Phone className="h-4 w-4 mr-2 text-charity-orange-500" />
             <span className="text-sm">{event.contact}</span>
@@ -608,6 +609,26 @@ const Programs = () => {
                   </div>
                 )}
 
+                {selectedEvent.gallery && selectedEvent.gallery.length > 0 && (
+                  <div className="mb-8">
+                    <h2 className="text-2xl font-bold text-charity-neutral-800 mb-4">
+                      Photo Gallery
+                    </h2>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      {selectedEvent.gallery.map(
+                        (url: string, index: number) => (
+                          <img
+                            key={index}
+                            src={url}
+                            alt={`${selectedEvent.title} photo ${index + 1}`}
+                            className="w-full h-48 object-cover rounded-xl"
+                          />
+                        ),
+                      )}
+                    </div>
+                  </div>
+                )}
+
                 {/* Expected Impact or Actual Impact */}
                 {(selectedEvent.expectedImpact ||
                   selectedEvent.actualImpact) && (
@@ -685,13 +706,6 @@ const Programs = () => {
                 {/* Event Details Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                   <div className="bg-charity-orange-50 p-6 rounded-xl">
-                    <h3 className="text-lg font-bold text-charity-neutral-800 mb-4 flex items-center">
-                      <MapPin className="h-5 w-5 text-charity-orange-600 mr-2" />
-                      Event Location
-                    </h3>
-                    <p className="text-charity-neutral-700 mb-4">
-                      {selectedEvent.venue}
-                    </p>
                     <div className="flex items-center space-x-2">
                       <Phone className="h-4 w-4 text-charity-orange-600" />
                       <span className="text-charity-neutral-700">

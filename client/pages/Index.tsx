@@ -81,16 +81,16 @@ const Index = () => {
   // Featured children for homepage (first 4)
   const featuredChildren = [
     {
-      id: "maria-001",
-      name: "Maria Mwangi",
+      id: "kevin-001",
+      name: "Kevin Gitonga",
       age: 8,
       location: "Mwanza Region",
       school: "Mwanza Primary School",
-      grade: "Standard 3",
+      grade: "Grade 3",
       story:
         "Maria loves mathematics and dreams of becoming a teacher. She walks 5km to school daily and helps her mother with farming after classes.",
       image:
-        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2Fb8b21871733e41299357e2253b20e98f?format=webp&width=800",
       monthlyNeed: 45,
       interests: ["Mathematics", "Reading", "Farming"],
       dreamJob: "Teacher",
@@ -101,11 +101,11 @@ const Index = () => {
       age: 12,
       location: "Arusha Region",
       school: "Arusha Community Secondary",
-      grade: "Form 1",
+      grade: "Grade 9",
       story:
         "David is passionate about science and wants to become a doctor. His father is a subsistence farmer and struggles to pay school fees.",
       image:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2F950583433afd4f3aa883c9d1cc87031d?format=webp&width=800",
       monthlyNeed: 65,
       interests: ["Biology", "Chemistry", "Football"],
       dreamJob: "Doctor",
@@ -120,7 +120,7 @@ const Index = () => {
       story:
         "Grace excels in her studies and wants to become an engineer. She comes from a single-parent household and needs support to continue her education.",
       image:
-        "https://images.unsplash.com/photo-1494790108755-2616c6b57a3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2F4938be7564894703871587a39102255b?format=webp&width=800",
       monthlyNeed: 75,
       interests: ["Mathematics", "Physics", "Technology"],
       dreamJob: "Engineer",
@@ -131,15 +131,22 @@ const Index = () => {
       age: 10,
       location: "Kilimanjaro Region",
       school: "Kilimanjaro Primary School",
-      grade: "Standard 5",
+      grade: "Grade 5",
       story:
         "John is a bright student who loves to read. His parents work as casual laborers and cannot afford his educational expenses consistently.",
       image:
-        "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+        "https://cdn.builder.io/api/v1/image/assets%2F12495c24e4264caea932f0480ae45edc%2F5de7bd1782db4332a9ee345b7cc61f01?format=webp&width=800",
       monthlyNeed: 50,
       interests: ["Reading", "Writing", "History"],
       dreamJob: "Writer",
     },
+  ];
+
+  const heroVideos = [
+    "https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2F1f6c0f523ad54f18a5f52f37dc049f0c?alt=media&token=9e514447-4494-4cd5-9725-09fe72e6d126&apiKey=12495c24e4264caea932f0480ae45edc",
+    "https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2F9a62f52bea6e463bbae63722453a7c48?alt=media&token=bae9cd15-3309-40bc-a90f-42a3b9357eb5&apiKey=12495c24e4264caea932f0480ae45edc",
+    "https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2F923a22f1c680415a9aeefec2fad8a04c?alt=media&token=27781788-7fd4-4088-9027-e6a8fc72cce9&apiKey=12495c24e4264caea932f0480ae45edc",
+    "https://cdn.builder.io/o/assets%2F12495c24e4264caea932f0480ae45edc%2Fe8c47f925a6f4688bcf58cde4a4de079?alt=media&token=3932eb45-6e62-45eb-ad95-41c0d85f8a5c&apiKey=12495c24e4264caea932f0480ae45edc",
   ];
 
   const heroImages = [
@@ -213,8 +220,8 @@ const Index = () => {
   ];
 
   const stats = [
-    { number: "72+", label: "Total Campaigns" },
-    { number: "96+", label: "Become Volunteer" },
+    { number: "15+", label: "Total Campaigns" },
+    { number: "50+", label: "Volunteers" },
     { number: "8K+", label: "Quick Fundraise" },
     { number: "87+", label: "Happy Volunteers" },
   ];
@@ -251,9 +258,12 @@ const Index = () => {
                   index === currentSlide ? "opacity-100" : "opacity-0",
                 )}
               >
-                <img
-                  src={image.src}
-                  alt=""
+                <video
+                  src={heroVideos[index % heroVideos.length]}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-black/40" />
